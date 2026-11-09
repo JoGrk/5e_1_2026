@@ -75,3 +75,8 @@ REVOKE ALL ON 5e_1_komis.auta FROM 'dwa1'@'localhost';
 -- A. Zaloguj się jako użytkownik jeden i ustaw hasło 'zaq1@WSX'
 -- B. Ustaw hasło dla użytkownika dwa na 'zaq1@WSX'
 -- C. z poziomu konta root zmień hasło dla użytkownika 
+
+SET PASSWORD = PASSWORD('zaq1@WSX');
+
+SET PASSWORD for 'dwa1'@'localhost' = PASSWORD('zaq1@WSX');
+
