@@ -43,16 +43,37 @@ SELECT *
 FROM zamowienia;
 --        11. włącz (ustaw) rolę r1
 
+SET ROLE r1;
+
 --        12. sprawdź, czy możesz wyświetlić dane z tabeli zamowienia
+
+SELECT * FROM zamowienia;
 
 --         13. sprawdź, czy możesz usunąć zamowienie o id 3
 
+DELETE FROM zamowienia
+WHERE id = 3;
+
 -- 14. do roli r1 dodaj prawo do usuwania danych z tabeli zamowienia
 
+create table zamowienia (
+    id int
+);
+grant delete on 5e_1_komis.zamowienia to 'r1';
 --          15. sprawdź uprawnienia
-
+SHOW GRANTS;
 --          16. usuń zamówienie o id 2
+INSERT INTO zamowienia
+values
+(1),(2),(3);
+
+DELETE FROM zamowienia
+WHERE ID = 2;
 
 -- 17. usuń rolę r1
 
+DROP ROLE 'r1';
+
 -- 18. usuń użytkownika u1
+
+DROP USER 'u1'@'localhost';
