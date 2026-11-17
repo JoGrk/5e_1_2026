@@ -1,0 +1,21 @@
+-- − Zapytanie 1: liczące średnią temperaturę dla miesiąca o identyfikatorze 7. Wyliczona wartość jest zaokrąglona do dwóch miejsc po przecinku
+
+SELECT ROUND(AVG(temperatura),2) as avg_temperatura
+FROM pomiary
+WHERE id_miesiac = 7;
+
+-- − Zapytanie 2: wstawiające do tabeli miejscowosc wiersz z danymi „Kijów”, „Ukraina”. Klucz nadawany automatycznie
+INSERT INTO miejscowosc(id, nazwa, kraj) value(null,'Kijów','Ukraina');
+-- − Zapytanie 3: wybierające jedynie nazwy miast i krajów z tabeli miejscowosc oraz odpowiadające im temperatury w miesiącu o identyfikatorze 7. Należy posłużyć się relacją
+
+SELECT nazwa, kraj, temperatura
+FROM miejscowosc
+    INNER JOIN pomiary ON miejscowosc.id = pomiary.id_miejscowosc
+WHERE id_miesiac = 7;
+
+-- − Zapytanie 4: wybierające jedynie nazwy miesięcy z tabeli miesiace oraz odpowiadające im średnie temperatury. Należy posłużyć się relacją
+
+SELECT nazwa, AVG(temperatura)
+FROM miesiace
+    INNER JOIN pomiary ON miesiace.id = pomiary.id_miesiac
+GROUP BY miesiace.id;
