@@ -5,6 +5,14 @@
 
     $login_f = $_POST['login-f']?? NULL;
     $password_f = $_POST['password-f']?? NULL;
+
+    if($login_f && $password_f){
+        if($login_f == 'admin' && $password_f == '123'){
+            $_SESSION['username'] = $login_f;
+            header('location:wyniki.php');
+            exit;
+        }
+    }
 ?>
 <!DOCTYPE html>
 <html lang="pl">
