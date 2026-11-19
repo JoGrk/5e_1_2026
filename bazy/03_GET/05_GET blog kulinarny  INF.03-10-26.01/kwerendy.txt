@@ -1,0 +1,28 @@
+-- − Zapytanie 1: wybierające jedynie nazwę, trudność i kalorie potrawy o identyfikatorze równym 7
+
+SELECT nazwa, trudnosc, kalorie
+FROM potrawy
+WHERE idpotrawy = 7;
+
+-- − Zapytanie 2: wybierające jedynie nazwę potrawy i odpowiadające jej pole rodzaj z tabeli rodzaje dla potrawy o identyfikatorze równym 7. Należy posłużyć się relacją
+SELECT nazwa, rodzaj
+FROM potrawy
+ INNER JOIN rodzaje ON potrawy.idRodzaje = rodzaje.idRodzaje
+WHERE idpotrawy = 7;
+-- − Zapytanie 3: wybierające jedynie nazwę potrawy i odpowiadające jej nazwy alergenów dla potrawy o identyfikatorze równym 7. Zapytanie wykorzystuje relację n:m pomiędzy trzema tabelami
+
+SELECT
+    nazwa,
+    alergen
+FROM potrawy
+    INNER JOIN lista_alergenow USING (idpotrawy)
+    INNER JOIN alergeny USING (idalergeny)
+WHERE idpotrawy = 7;
+
+-- − Zapytanie 4: wybierające jedynie pola przepis i plik dla potrawy o identyfikatorze równym 7
+
+SELECT
+    przepis,
+    plik
+FROM potrawy
+WHERE idpotrawy = 7;
