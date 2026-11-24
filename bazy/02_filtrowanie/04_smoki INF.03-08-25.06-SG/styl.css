@@ -1,0 +1,61 @@
+*{
+    text-align: center;
+    font-family: Georgia;
+}
+
+header, footer{
+    background-color: Tomato;
+    color: mistyrose;
+    padding: 10px;
+}
+
+nav{
+    width: 20%;
+}
+
+.flex{
+    display: flex;
+}
+
+nav  > div{
+    background-color: #FFAEA5;
+    height: 170px;
+    font-size: 200%;
+}
+
+.ndiv1{
+    background-color: MistyRose;
+}
+
+main{
+    background-color: MistyRose;
+    width: 80%;
+    height: 510px;
+    overflow: auto;
+}
+
+.msec2, .msec3{
+    display: none;
+}
+
+table{
+    margin: auto;
+    width: 60%;
+    border: dashed 1px indigo;
+
+
+}
+select, button{
+    margin: 20px;
+}
+
+dt{
+    font-weight: bold;
+    font-style: italic;
+
+}
+dt:hover{
+    font-size: 180%;
+}
+
+
