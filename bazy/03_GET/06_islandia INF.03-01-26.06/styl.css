@@ -3,19 +3,26 @@
 }
 
 body {
-    margin: 0;
+    display: grid;
+    grid-template-columns: 70%  25%;
+    grid-template-areas: 
+            'header  aside'
+            'main  aside'
+            'footer  footer';
+
   
-}
-
-
+} 
 
 
 header,
 main {
-    width: 100%;
+    
     text-align: center;
 }
 
+main{
+    grid-area: main;
+}
 
 header,
 aside {
@@ -24,21 +31,24 @@ aside {
 }
 
 header {
+    grid-area: header;
     height: 100px;
     padding: 2%;
 }
 
 aside {
-    width: 25%;
+    grid-area: aside ;
     height: 700px;
     line-height: 2;
 }
 
 footer {
     padding-top: 10px;
+    grid-area: footer;
 }
 
 section {
+    
     border: 1px dashed dimgray;
     margin-top: 10px;
     margin-bottom: 10px;
