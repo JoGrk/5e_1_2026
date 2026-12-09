@@ -1,0 +1,26 @@
+-- − Zapytanie 1: wybierające z tabeli uczniowie imię, nazwisko i klasę wszystkich uczniów  z klasy 2B. 
+
+select imie, nazwisko, klasa
+from uczniowie
+where klasa='2B';
+
+--− Zapytanie 2: wyliczające ilu w bazie danych jest uczniów z alergią, a ile bez alergii  i wyświetlające wyniki w dwóch kolumnach „uczniowie_bez_alergii”  i „uczniowie_z_alergia” 
+
+select count(id_alergii) as uczniowie_z_alergia, count(*)-count(id_alergii) as uczniowie_bez_alergii
+from uczniowie;
+
+--− Zapytanie 3: wybierające bez powtórzeń z bazy danych wyłącznie imię, nazwisko i klasę tych uczniów, którzy zamówili przynajmniej jeden posiłek wegetariański w stołówce szkolnej. 
+SELECT DISTINCT imie,nazwisko,klasa
+FROM uczniowie
+    INNER JOIN zamowienia USING(id_ucznia)
+    INNER JOIN posilki USING(id_posilku)
+WHERE wegetarianski = 1;
+
+
+
+
+--− Zapytanie 4: wyświetli nazwy typów posiłków oraz liczbę posiłków przypisanych do każdego typu.
+SELECT typy_posilkow.nazwa, COUNT(id_posilku) as 'liczba posilkow'
+FROM posilki
+    INNER JOIN typy_posilkow USING(id_typu)
+GROUP BY id_typu;

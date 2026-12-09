@@ -1,0 +1,72 @@
+*{
+    font-family: Century;
+}
+
+header{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+   
+    align-items: center;
+}
+
+header img{
+    display: inline-block;
+}
+
+header, footer{
+    background-color: #CCA10B;
+    color: white;
+    font-style: italic;
+    padding: 5px;
+    text-align: center;
+}
+
+.left,.right{
+    background-color: rgba(5, 160, 88, 80%);
+}
+
+.left{
+    text-align: left;
+    width: 70%;
+    height: 620px;
+}
+
+.right{
+    font-family: 'LucidaConsole','Consolas','Courier New',monospace;
+    width: 30%;
+    height: 600px;
+    padding-top: 20px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+header p{
+    font-weight: bold;
+    font-size: 32px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+h1{
+    padding-left: 30px;
+}
+
+article img{
+    height: 100px;
+    width: 100px;
+    padding: 10px;
+    margin-left: 30px;
+}
+
+.border{
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.7);
+}
+
+main{
+    display: flex;
+}
+
+.dish{
+    display: none;
+}
