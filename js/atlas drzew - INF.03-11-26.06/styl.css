@@ -1,0 +1,77 @@
+.main{
+    display: grid;
+    grid-template-areas: 
+    'aside nav'
+    'aside main';
+    grid-template-columns: 25% 55%;
+}
+
+aside{
+    grid-area: aside;
+    height: 720px;
+    text-align: center;
+}
+
+nav{
+    grid-area: nav;
+    height: 90px;
+}
+
+main{
+    grid-area: main;
+    padding: 22px;
+    margin-left: 3%;
+    box-shadow: 0px 0px 25px grey;
+}
+
+header{
+    background-image: url('naglowek.png');
+    height: 170px;
+}
+
+.img, main{
+    height: 530px;
+    overflow: auto;
+}
+
+footer{
+    background-color: crimson;
+}
+
+.opis{
+    font-size: 150%;
+    line-height: 150%;
+    text-align: justify;
+}
+
+li{
+    display: inline-block;
+    width: 30%;
+}
+
+a{
+    display: block;
+    color: #382828;
+    font-size: 180%;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+aside img{
+    border-right: 4px solid crimson ;
+    border-bottom: 4px solid crimson;
+    border-radius: 25px;
+}
+
+aside img:hover{
+    border-color: teal;
+}
+
+h1{
+    font-family: chiller, fantasy;
+    color: crimson;
+    font-size: 152px;
+    letter-spacing: 30px;
+    margin: 0%;
+}
+
